@@ -21,7 +21,7 @@
   <a href="https://github.com/soham-patra19">
     <img src="https://img.shields.io/badge/GitHub-soham--patra19-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+  <a href="https://www.linkedin.com/in/soham-patra-7a7806317/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
@@ -113,7 +113,7 @@ I use projects to apply computer science concepts, experiment with
 technologies, and develop practical problem-solving skills.
 
 <!--
-Replace the examples below with real projects.
+Replace these examples with real projects before publishing.
 Delete any project section that you have not started.
 -->
 
@@ -181,7 +181,7 @@ I aim to build meaningful contributions as I gain experience.
 
 ## 📊 GitHub Activity
 
-<p>
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=soham-patra19&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics" height="165"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soham-patra19&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" height="165"/>
 </p>
@@ -194,11 +194,11 @@ I'm open to connecting with students, developers, researchers,
 and professionals interested in software engineering, AI/ML,
 data science, and open-source development.
 
-<p>
+<p align="center">
   <a href="https://github.com/soham-patra19">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github" alt="GitHub profile"/>
   </a>
-  <a href="www.linkedin.com/in/soham-patra-7a7806317">
+  <a href="https://www.linkedin.com/in/soham-patra-7a7806317/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn profile"/>
   </a>
 </p>
