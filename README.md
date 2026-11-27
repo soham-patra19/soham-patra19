@@ -198,7 +198,7 @@ data science, and open-source development.
   <a href="https://github.com/soham-patra19">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github" alt="GitHub profile"/>
   </a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+  <a href="www.linkedin.com/in/soham-patra-7a7806317">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn profile"/>
   </a>
 </p>
