@@ -1,26 +1,40 @@
 
-<!-- ====================================================== -->
-<!--                  CINEMATIC PROFILE                     -->
-<!-- ====================================================== -->
+<!-- ========================================================= -->
+<!--                 CINEMATIC PROFILE README                  -->
+<!-- ========================================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:0F172A,55:164E63,80:0891B2,100:06B6D4&height=250&section=header&text=SOHAM%20PATRA&fontSize=65&fontColor=E0F2FE&fontAlignY=38&animation=fadeIn&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING%20%7C%20SOFTWARE%20ENGINEERING&descSize=13&descAlignY=60&descColor=67E8F9" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=850&lines=Building+intelligent+systems.;Engineering+solutions+through+code.;Exploring+AI%2C+Machine+Learning+%26+Deep+Learning.;Turning+ideas+into+real-world+applications." />
+<!-- CINEMATIC INTRO -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,20:0B1120,45:164E63,75:0891B2,100:06B6D4&height=280&section=header&text=SOHAM%20PATRA&fontSize=68&fontColor=E0F7FF&fontAlignY=36&animation=fadeIn&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING%20%7C%20SOFTWARE%20ENGINEERING&descSize=13&descAlignY=57&descColor=67E8F9" />
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=67E8F9&center=true&vCenter=true&width=850&lines=BUILDING+INTELLIGENT+SYSTEMS.;ENGINEERING+THE+FUTURE+WITH+AI.;TURNING+IDEAS+INTO+REAL-WORLD+APPLICATIONS.;CODE.+CREATE.+INNOVATE." />
+
+<br/><br/>
+
 <img src="https://komarev.com/ghpvc/?username=soham-patra19&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" />
 <img src="https://img.shields.io/github/followers/soham-patra19?style=for-the-badge&color=0891B2&labelColor=020617&logo=github" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/IIIT_Kalyani-B.Tech_CSE-020617?style=for-the-badge&labelColor=020617&color=0891B2" />
+<img src="https://img.shields.io/badge/FOCUS-AI_%26_Machine_Learning-020617?style=for-the-badge&labelColor=020617&color=0891B2" />
 
 </div>
 
 ---
 
-<!-- ABOUT -->
+<!-- ABOUT ME -->
+
+<div align="center">
 
 ## ◈ ABOUT ME
+
+<img width="70%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:164E63,100:020617&height=3" />
+
+</div>
 
 Hello! I'm **Soham Patra**, a Computer Science and Engineering undergraduate at **IIIT Kalyani (2024–2028)**.
 
@@ -36,9 +50,9 @@ I'm interested in building intelligent applications, developing machine learning
 
 <!-- CONNECT -->
 
-## ◈ CONNECT WITH ME
-
 <div align="center">
+
+## ◈ CONNECT WITH ME
 
 <a href="https://github.com/soham-patra19">
 <img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=white" />
@@ -56,7 +70,13 @@ I'm interested in building intelligent applications, developing machine learning
 
 <!-- TECH STACK -->
 
+<div align="center">
+
 ## ◈ TECHNOLOGIES & TOOLS
+
+<img width="70%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:164E63,100:020617&height=3" />
+
+</div>
 
 ### Programming Languages
 
@@ -80,7 +100,7 @@ I'm interested in building intelligent applications, developing machine learning
 
 <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv&theme=dark" />
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
@@ -99,9 +119,15 @@ I'm interested in building intelligent applications, developing machine learning
 
 ---
 
-<!-- EXPERIENCE -->
+<!-- PROFESSIONAL EXPERIENCE -->
+
+<div align="center">
 
 ## ◈ PROFESSIONAL EXPERIENCE
+
+<img width="70%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:164E63,100:020617&height=3" />
+
+</div>
 
 <table>
 <tr>
@@ -134,7 +160,13 @@ Working as a Full-Stack Development Intern, gaining practical experience in appl
 
 <!-- PROJECTS -->
 
+<div align="center">
+
 ## ◈ FEATURED PROJECTS
+
+<img width="70%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:164E63,100:020617&height=3" />
+
+</div>
 
 ### 01. Hybrid ML-Based Energy Demand Forecasting System
 
@@ -176,11 +208,15 @@ A project focused on acoustic and seismic signal acquisition and monitoring conc
 
 ---
 
-<!-- CURRENT LEARNING -->
+<!-- CURRENTLY LEARNING -->
+
+<div align="center">
 
 ## ◈ CURRENTLY EXPLORING
 
-<div align="center">
+<img width="70%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:164E63,100:020617&height=3" />
+
+<br/>
 
 <img src="https://img.shields.io/badge/Machine_Learning-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=FACC15" />
 <img src="https://img.shields.io/badge/Deep_Learning-0F172A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
@@ -196,15 +232,19 @@ A project focused on acoustic and seismic signal acquisition and monitoring conc
 
 <!-- GITHUB STATISTICS -->
 
+<div align="center">
+
 ## ◈ GITHUB STATISTICS
 
-<div align="center">
+<img width="70%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:164E63,100:020617&height=3" />
+
+<br/><br/>
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=soham-patra19&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=67E8F9&icon_color=22D3EE&text_color=CBD5E1&include_all_commits=true" />
 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soham-patra19&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=67E8F9&text_color=CBD5E1" />
 
-<br/>
+<br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=soham-patra19&theme=tokyonight&hide_border=true&background=020617&ring=06B6D4&fire=22D3EE&currStreakLabel=67E8F9" />
 
@@ -212,21 +252,15 @@ A project focused on acoustic and seismic signal acquisition and monitoring conc
 
 ---
 
-<!-- CONTRIBUTION GRAPH -->
-
-## ◈ CONTRIBUTION ACTIVITY
+<!-- AREAS OF INTEREST -->
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=soham-patra19&bg_color=020617&color=67E8F9&line=0891B2&point=E0F2FE&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+## ◈ AREAS OF INTEREST
+
+<img width="70%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:164E63,100:020617&height=3" />
 
 </div>
-
----
-
-<!-- CAREER INTEREST -->
-
-## ◈ AREAS OF INTEREST
 
 - Artificial Intelligence & Machine Learning
 - Deep Learning & Generative AI
@@ -237,16 +271,22 @@ A project focused on acoustic and seismic signal acquisition and monitoring conc
 
 ---
 
-<!-- FOOTER -->
+<!-- CINEMATIC OUTRO -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:164E63,100:06B6D4&height=2&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,30:164E63,70:0891B2,100:020617&height=3" />
 
-### BUILD • LEARN • INNOVATE
+<br/>
 
-*Exploring technology. Engineering possibilities.*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=BUILD.+LEARN.+INNOVATE.;THE+NEXT+IDEA+STARTS+HERE.;ENGINEERING+POSSIBILITIES." />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:0891B2,70:164E63,100:020617&height=150&section=footer&animation=fadeIn" />
+<br/><br/>
+
+### EXPLORING TECHNOLOGY. ENGINEERING POSSIBILITIES.
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,25:0891B2,55:164E63,80:0F172A,100:020617&height=180&section=footer&animation=fadeIn" />
 
 </div>
