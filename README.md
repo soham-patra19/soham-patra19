@@ -168,43 +168,19 @@ Working as a Full-Stack Development Intern, gaining practical experience in appl
 
 </div>
 
-### 01. Hybrid ML-Based Energy Demand Forecasting System
+### 01. Automated Billing System
 
-A machine learning-based project focused on forecasting energy demand using historical data and predictive modelling techniques.
+A Python-based desktop application designed to simplify business billing operations through product and customer management, automated GST calculations, sales tracking, and PDF invoice generation. Uses SQLite for persistent data storage and Tkinter for the graphical user interface.
 
-**Focus:** Machine Learning · Python · Data Analysis · Forecasting
-
----
-
-### 02. Smart Traffic Monitoring & Control System
-
-A smart traffic management project focused on monitoring traffic conditions and exploring intelligent traffic control solutions.
-
-**Focus:** Intelligent Systems · Computer Vision · Automation
+**Focus:** Python · Tkinter · SQLite · ReportLab · Database Management · PDF Generation
 
 ---
 
-### 03. Travelobia
+### 02. Real-Time Poll Application
 
-A web-based travel project designed to provide a digital platform for travel-related exploration and services.
+A real-time polling application designed to allow users to create polls, participate in voting, and view live results. Focuses on interactive user experiences, efficient data handling, and real-time result updates.
 
-**Focus:** Full-Stack Development · Web Technologies
-
----
-
-### 04. Peer-to-Peer Chat Client
-
-A peer-to-peer communication project focused on enabling direct communication between connected clients.
-
-**Focus:** Networking · Client-Server Concepts · Programming
-
----
-
-### 05. ASTAS — Acoustic-Seismic Transient Acquisition & Tactical Sentry System
-
-A project focused on acoustic and seismic signal acquisition and monitoring concepts.
-
-**Focus:** Signal Acquisition · Embedded Systems · Sensor Technology
+**Focus:** Full-Stack Development · JavaScript · Real-Time Communication · Database Management · Web Technologies
 
 ---
 
