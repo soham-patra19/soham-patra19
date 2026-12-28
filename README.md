@@ -289,4 +289,4 @@ A project focused on acoustic and seismic signal acquisition and monitoring conc
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,25:0891B2,55:164E63,80:0F172A,100:020617&height=180&section=footer&animation=fadeIn" />
 
 </div>
-this is current read me , everything should be exactly same as given, just instead of those projects add Automated Billing System and Real Time Poll Application
+
