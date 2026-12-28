@@ -1,4 +1,3 @@
-
 <!-- ========================================================= -->
 <!--                 CINEMATIC PROFILE README                  -->
 <!-- ========================================================= -->
@@ -168,19 +167,43 @@ Working as a Full-Stack Development Intern, gaining practical experience in appl
 
 </div>
 
-### 01. Automated Billing System
+### 01. Hybrid ML-Based Energy Demand Forecasting System
 
-A Python-based desktop application designed to simplify business billing operations through product and customer management, automated GST calculations, sales tracking, and PDF invoice generation. Uses SQLite for persistent data storage and Tkinter for the graphical user interface.
+A machine learning-based project focused on forecasting energy demand using historical data and predictive modelling techniques.
 
-**Focus:** Python · Tkinter · SQLite · ReportLab · Database Management · PDF Generation
+**Focus:** Machine Learning · Python · Data Analysis · Forecasting
 
 ---
 
-### 02. Real-Time Poll Application
+### 02. Smart Traffic Monitoring & Control System
 
-A real-time polling application designed to allow users to create polls, participate in voting, and view live results. Focuses on interactive user experiences, efficient data handling, and real-time result updates.
+A smart traffic management project focused on monitoring traffic conditions and exploring intelligent traffic control solutions.
 
-**Focus:** Full-Stack Development · JavaScript · Real-Time Communication · Database Management · Web Technologies
+**Focus:** Intelligent Systems · Computer Vision · Automation
+
+---
+
+### 03. Travelobia
+
+A web-based travel project designed to provide a digital platform for travel-related exploration and services.
+
+**Focus:** Full-Stack Development · Web Technologies
+
+---
+
+### 04. Peer-to-Peer Chat Client
+
+A peer-to-peer communication project focused on enabling direct communication between connected clients.
+
+**Focus:** Networking · Client-Server Concepts · Programming
+
+---
+
+### 05. ASTAS — Acoustic-Seismic Transient Acquisition & Tactical Sentry System
+
+A project focused on acoustic and seismic signal acquisition and monitoring concepts.
+
+**Focus:** Signal Acquisition · Embedded Systems · Sensor Technology
 
 ---
 
@@ -266,3 +289,4 @@ A real-time polling application designed to allow users to create polls, partici
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,25:0891B2,55:164E63,80:0F172A,100:020617&height=180&section=footer&animation=fadeIn" />
 
 </div>
+this is current read me , everything should be exactly same as given, just instead of those projects add Automated Billing System and Real Time Poll Application
